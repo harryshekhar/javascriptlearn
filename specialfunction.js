@@ -9,7 +9,7 @@ const num = parseInt(numStr);
 console.log(num); 
 // parseint used to convert a string into int , float , number
 
-//.slice(1)....3
+//.slice(1)......3
 console.log("hello world".slice(1)); // "ello world"
 // .slice(1) used to extract a part of a string starting from index given (1)
 // it used to remove the first character of the string like removing symbol of currency $100
