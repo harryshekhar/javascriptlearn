@@ -41,6 +41,7 @@ console.log(+"123abc"); // NaN
 
 //prefix and postfix increment
 let x = 5;
-console.log(++x); // 6 (prefix increment)
-console.log(x++); // 6 (postfix increment)
-
+console.log(++x); // 6 (prefix: increments x to 6, then returns 6)
+console.log(x);   // x is now 6
+console.log(x++); // 6 (postfix: returns the current value 6, THEN increments x to 7)
+console.log(x);   // x is now 7

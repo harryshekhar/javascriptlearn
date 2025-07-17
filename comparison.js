@@ -1,33 +1,19 @@
 
-// console.log("2" == 2); // loose equality
-// console.log("2" === 2); // strict equality
-// console.log("2" != 2); // loose inequality
-// console.log("2" !== 2); // strict inequality
-// console.log("2" < 2); // less than
-// console.log("2" <= 2); // less than or equal to
-// console.log("2" > 2); // greater than
-// console.log("2" >= 2); // greater than or equal to
-// console.log("2" < "3"); // string comparison
-// console.log("2" > "3"); // string comparison
-// console.log("2" == "2"); // string comparison
-// console.log("2" === "2"); // string comparison
-// console.log("2" != "2"); // string comparison
-// console.log("2" !== "2"); // string comparison
-// console.log("2" < "10"); // string comparison
-// console.log("2" > "10"); // string comparison
-// console.log("2" <= "10"); // string comparison
-// console.log("2" >= "10"); // string comparison
+console.log("2" == 2);   // true (loose equality performs type coercion)
+console.log("2" === 2);  // false (strict equality checks type and value)
+
+// String comparison is lexicographical (like a dictionary), not numerical.
+console.log("2" > "10"); // true, because the character '2' comes after the character '1'.
 
 
-// console.log(null == undefined); // loose equality
-// console.log(null === undefined); // strict equality
-// console.log(null != undefined); // loose inequality
-// console.log(null !== undefined); // strict inequality
+console.log(null == undefined);  // true (loose equality treats them as the same)
+console.log(null === undefined); // false (strict equality knows they are different types)
 
 
-// // console.log(null = 0); // in null it cant be zero but it can be booleaan
-// console.log(null == 0);
-// console.log(null === 0);
+// A very tricky part of JavaScript!
+console.log(null > 0);   // false
+console.log(null == 0);  // false (the equality check `==` has special rules for null)
+console.log(null >= 0);  // true! Why? Because for relational comparisons (>, <, >=, <=), null is converted to 0. So this becomes (0 >= 0), which is true.
 
 
 console.log(1===2);
